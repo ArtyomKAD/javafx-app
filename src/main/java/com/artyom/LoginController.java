@@ -55,6 +55,7 @@ public class LoginController {
             try (ResultSet rs = ps.executeQuery()) {
                 if (!rs.next()) {
                     System.out.println("Пользователь с таким email не найден");
+                    return;
                 }
 
                 String storedHash = rs.getString("password_hash");
