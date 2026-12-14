@@ -1,0 +1,54 @@
+# Скомпилированные файлы Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Локальные SDK и сборки jlink / jpackage
+javafx-sdk-*/
+javafx-jmods-*/
+out/
+dist/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+.classpath
+.project
+.settings/
+.factorypath
+
+# Конфигурации с паролями и локальные настройки (если используете)
+*.env
+local.properties
+application-local.properties
+
+# Системные файлы ОС
+.DS_Store
+Thumbs.db
+*~
