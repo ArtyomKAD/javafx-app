@@ -43,8 +43,10 @@ public class LoginController {
         }
 
         String sql = """
-                    SELECT id, name, email, password_hash, created_at, status, role_id
-                    FROM public.users
+                    SELECT u.id, u.name, u.email, u.password_hash, u.created_at, u.status, r.name as role_name
+                    FROM public.users u
+                    join roles r
+                    on u.role_id = r.id
                     WHERE email=?;
                 """;
 
@@ -67,8 +69,9 @@ public class LoginController {
 
                 int userId = rs.getInt("id");
                 String userName = rs.getString("name");
+                String role_name = rs.getString("role_name");
 
-                System.out.println("Добро пожаловать, " + userName + " (id=" + userId + ")");
+                System.out.println("Добро пожаловать, " + userName + " (id=" + userId + ", role: " + role_name +")");
             }
         }
     }
